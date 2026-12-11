@@ -122,6 +122,9 @@ Replace the constructor of ch.ivyteam.ivy.workflow.document.Path `new Path(Strin
 
 #### Low Priority
 
+##### Project metadata
+Remove all tracked `.project` and `.factorypath` files from the repository. It's no longer required since Ivy14 moved to vscode
+
 ##### Java warnings
 Fix warnings that fail the pipeline: remove unused imports, inline Javadoc-only imports, and replace unused lambda parameters with `_` where the current Java level allows it.
 
